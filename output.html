@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <title>Ukázka čištění HTML</title>
+<style type="text/css">
+.cls1 { color: red; font-weight: bold; }
+.cls2 { font-size: 18px; }
+.cls3 { border: 1px solid black; }
+</style>
+</head>
+<body>
+  <div class="cls1">
+    <h1 class="cls1">Titulek</h1>
+    alert('x');
+    <p class="cls2">Ahoj <span class="cls2">světe</span></p>
+    
+      Text v nepovoleném tagu
+      <strong class="cls2">zůstane zachován</strong>
+    
+    <img src="photo.jpg" alt="Foto" class="cls3">
+    
+  </div>
+</body>
+</html>
